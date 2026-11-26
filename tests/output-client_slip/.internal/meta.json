@@ -1,0 +1,18 @@
+{
+  "test_id": "aa43445e-3a79-4ee1-b98f-a60befb25fc3",
+  "project_id": "01M7YG7KKNEMFZFXMV0NRPG5A1",
+  "folder_id": "01M7YG82AT8B9KNDN6ZX43Z81G",
+  "org_id": "3444271",
+  "session_name": "client_slip",
+  "commit_id": "546d6019-ff05-4d0a-b4f8-c2da91c44a32",
+  "testcase_id": "01M8BT3BPNHVGV2FJ4EB2ZT8M4",
+  "executions": [
+    {
+      "execution_id": "35d8c09a-0362-493f-85bc-42145fa9e981",
+      "run_kind": "author",
+      "status": "passed",
+      "valid": true,
+      "at": "2026-11-26T11:34:09.168Z"
+    }
+  ]
+}

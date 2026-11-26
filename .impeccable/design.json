@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T03:20:00-08:00",
+  "title": "Design System: Firm",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "North Navy",
+        "canonical": "#1b3a4b",
+        "tonalRamp": ["#000d1c", "#082839", "#274658", "#466679", "#67879b", "#89aabf", "#accfe4", "#d1f5ff"]
+      },
+      "carbon": {
+        "role": "secondary",
+        "displayName": "Carbon Purple",
+        "canonical": "#5c4d7a",
+        "tonalRamp": ["#100125", "#2a1b43", "#473864", "#675886", "#8879a9", "#ab9bce", "#cfbff3", "#f5e4ff"]
+      },
+      "stamp": {
+        "role": "tertiary",
+        "displayName": "Oxide Red",
+        "canonical": "#9d2c2c",
+        "tonalRamp": ["#340000", "#590000", "#7f0612", "#a53433", "#cc5853", "#f47c74", "#ffa097", "#ffc5bb"]
+      },
+      "saved": {
+        "role": "tertiary",
+        "displayName": "Saved Green",
+        "canonical": "#1f6b45",
+        "tonalRamp": ["#001500", "#003210", "#00512c", "#27714b", "#4b946b", "#6fb78d", "#93ddb0", "#b8ffd5"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Desk Ink",
+        "canonical": "#1c2430",
+        "tonalRamp": ["#050b16", "#1d2532", "#3a4350", "#586270", "#798392", "#9ba6b5", "#bfcada", "#e4efff"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "color-mix(in srgb, #1c2430 72%, #1b3a4b)",
+        "tonalRamp": ["#020c18", "#182634", "#354453", "#536373", "#748495", "#96a7b9", "#bacbde", "#dff1ff"]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "North Ground",
+        "canonical": "#e4ebf0",
+        "tonalRamp": ["#070c0f", "#212629", "#3d4347", "#5c6266", "#7d8388", "#9fa6ab", "#c3cacf", "#e9f0f5"]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel White",
+        "canonical": "#f7fafb",
+        "tonalRamp": ["#0a0b0c", "#232526", "#404243", "#5f6262", "#808384", "#a3a5a6", "#c7cacb", "#eceff0"]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#0b0b0b", "#252525", "#424242", "#616161", "#828282", "#a5a5a5", "#c9c9c9", "#eeeeee"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule Grey",
+        "canonical": "#c5d2dc",
+        "tonalRamp": ["#040c13", "#1c262e", "#39444c", "#58636c", "#78848d", "#9aa7b1", "#becbd5", "#e3f1fb"]
+      },
+      "alert-wash": {
+        "role": "neutral",
+        "displayName": "Oxide Wash",
+        "canonical": "#f8e8e6",
+        "tonalRamp": ["#120807", "#2d2221", "#4b3f3d", "#6b5e5c", "#8d7f7d", "#b0a19f", "#d5c5c3", "#faeae8"]
+      },
+      "saved-wash": {
+        "role": "neutral",
+        "displayName": "Saved Wash",
+        "canonical": "#e5f3eb",
+        "tonalRamp": ["#050e09", "#1d2822", "#3a453f", "#59655e", "#79867f", "#9ca9a1", "#bfcdc5", "#e5f3eb"]
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Carbon Selection",
+        "canonical": "#d9cfe8",
+        "tonalRamp": ["#0e0717", "#292133", "#463d52", "#655c72", "#877d94", "#aaa0b8", "#cec4dd", "#f3e9ff"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The frozen total, in carbon purple, with tabular numerals."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The draft title, the slip title, and the client name."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The Firm wordmark in the bar."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Interface copy, fields, nav links, and table text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "The Accepted stamp."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "stamp-settle",
+        "value": "520ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The Accepted stamp rotates from -8deg to -1.5deg. It does not run when the user prefers reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "800px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "North navy action for Save draft and Accept this quote.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Save draft</button>",
+      "css": ".ds-btn-primary { font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; font-weight: 400; background: var(--navy); color: var(--panel); border: 1px solid var(--navy); border-radius: 2px; padding: 0.45rem 0.75rem; cursor: pointer; } .ds-btn-primary:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Transparent action for Add a line, Remove, and Copy.",
+      "html": "<button class=\"ds-btn-outline\" type=\"button\">Add a line</button>",
+      "css": ".ds-btn-outline { font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; font-weight: 400; background: transparent; color: var(--ink); border: 1px solid var(--navy); border-radius: 2px; padding: 0.45rem 0.75rem; cursor: pointer; } .ds-btn-outline:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Full-width field for a line label, an amount, or the client link.",
+      "html": "<input class=\"ds-input\" type=\"text\" value=\"Identity system\" aria-label=\"Line\">",
+      "css": ".ds-input { width: 100%; font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; color: var(--ink); background: #ffffff; border: 1px solid var(--line); border-radius: 2px; padding: 0.45rem 0.55rem; } .ds-input:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }"
+    },
+    {
+      "name": "Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Navy bar with the Firm wordmark and Desk and Client link.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-word\" href=\"/\">Firm</a><nav class=\"ds-nav\"><a href=\"/\" aria-current=\"page\">Desk</a><a href=\"/q/northline\">Client link</a></nav></header>",
+      "css": ".ds-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.85rem 1.5rem; background: var(--navy); color: var(--panel); font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; } .ds-word { color: inherit; font-weight: 600; font-size: 1.35rem; letter-spacing: -0.03em; text-decoration: none; } .ds-nav { display: flex; gap: 1.25rem; } .ds-nav a { color: inherit; text-decoration: none; } .ds-nav a[aria-current=\"page\"] { text-decoration: underline; text-underline-offset: 0.35rem; } .ds-bar a:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "pane",
+      "description": "White work panel for the draft, the slip, and the client page.",
+      "html": "<section class=\"ds-pane\"><h2>Accepted slip</h2></section>",
+      "css": ".ds-pane { background: var(--panel); color: var(--ink); border: 1px solid var(--line); padding: 1.25rem 1.35rem 1.5rem; font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; } .ds-pane h2 { margin: 0; font-size: 1.7rem; line-height: 1.1; letter-spacing: -0.03em; }"
+    },
+    {
+      "name": "Accepted Stamp",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Oxide mark on the frozen slip, rotated -1.5 degrees.",
+      "html": "<p class=\"ds-stamp\">Accepted 12 Nov 2026</p>",
+      "css": ".ds-stamp { display: inline-block; margin: 0; border: 2px solid var(--stamp); color: var(--stamp); background: transparent; text-transform: uppercase; letter-spacing: 0.06em; font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 0.78rem; font-weight: 600; padding: 0.28rem 0.5rem; transform: rotate(-1.5deg); } @media (prefers-reduced-motion: no-preference) { .ds-stamp { animation: ds-settle 520ms cubic-bezier(0.16, 1, 0.3, 1); } } @keyframes ds-settle { from { transform: rotate(-8deg); } to { transform: rotate(-1.5deg); } }"
+    },
+    {
+      "name": "Alert Banner",
+      "kind": "custom",
+      "refersTo": "banner-alert",
+      "description": "Oxide wash for a draft ahead of the slip or a form error.",
+      "html": "<p class=\"ds-banner\">Draft is $900 ahead of the accepted slip.</p>",
+      "css": ".ds-banner { margin: 0; padding: 0.55rem 0.7rem; background: #f8e8e6; color: var(--stamp); font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; line-height: 1.45; }"
+    },
+    {
+      "name": "Saved Banner",
+      "kind": "custom",
+      "refersTo": "banner-saved",
+      "description": "Green wash shown after the draft is saved.",
+      "html": "<p class=\"ds-banner-saved\">Draft saved.</p>",
+      "css": ".ds-banner-saved { margin: 0; padding: 0.55rem 0.7rem; background: #e5f3eb; color: var(--saved); font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; line-height: 1.45; }"
+    },
+    {
+      "name": "Frozen Total",
+      "kind": "custom",
+      "refersTo": "frozen-total",
+      "description": "The accepted figure in Source Serif 4 and carbon purple.",
+      "html": "<p class=\"ds-slip-total\">$4,200</p>",
+      "css": ".ds-slip-total { margin: 0.4rem 0 0.2rem; font-family: \"Source Serif 4\", \"Palatino Linotype\", serif; font-weight: 600; font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -0.04em; line-height: 0.95; color: var(--carbon); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Accepted Line",
+      "kind": "custom",
+      "refersTo": "slip-line",
+      "description": "One frozen line, label and amount, with tabular numerals.",
+      "html": "<ul class=\"ds-slip\"><li><span>Identity</span><span>$4,200</span></li></ul>",
+      "css": ".ds-slip { list-style: none; margin: 0; padding: 0; color: var(--ink); font-family: \"Familjen Grotesk\", \"Segoe UI\", sans-serif; font-size: 1.0625rem; line-height: 1.45; } .ds-slip li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cool North Light",
+    "overview": "Firm is a studio desk under cool north light. A navy bar sits on a grey-blue ground, and the work lives on white panels edged by a hairline rule. The density is a form being filled in. The draft and the accepted slip sit side by side, so the figure that can still move and the figure that cannot are on the desk together.\n\nFamiljen Grotesk carries the interface. Source Serif 4 carries the frozen total, large and in carbon purple. Oxide red is the Accepted stamp and the wash behind an alert. A saved draft turns a green wash. The ticket-wallet gesture survives as that stamp, rotated a degree and a half, settling once. Surfaces stay flat, and the page carries no pictures.",
+    "keyCharacteristics": [
+      "Navy bar, grey-blue ground, white panels with a 1px rule",
+      "Familjen Grotesk for the interface; Source Serif 4 only for the frozen total",
+      "Carbon purple reserved for the frozen total; oxide red for the stamp and the alert wash",
+      "Square panels; 2px corners only on fields and buttons",
+      "Flat stack, no shadows; one motion, the stamp settling to -1.5 degrees"
+    ],
+    "rules": [
+      {
+        "name": "The Frozen Figure Rule",
+        "body": "Carbon purple colors the frozen total and nothing else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Oxide Rule",
+        "body": "Oxide red is the Accepted stamp and the alert wash behind a draft-ahead warning or a form error. It does not fill a button, color a link, or set the draft total.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Freeze Rule",
+        "body": "Source Serif 4 sets the frozen total. Familjen Grotesk sets the rest of the interface, including headings and the stamp.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Money Rule",
+        "body": "The frozen total, the accepted lines, and the client-link field use tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Desk Split Rule",
+        "body": "Above 800px the desk is two columns, draft at 1.4fr and slip at 0.9fr, with a 1.25rem gap. At 800px and below the columns stack.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Stack Rule",
+        "body": "Depth is the navy bar on the grey-blue ground, with white panels separated by a 1px rule. There is no shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Panel Rule",
+        "body": "Panels, the bar, banners, and the stamp are square. A 2px corner belongs only to fields and buttons.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do set the frozen total in Source Serif 4, weight 600, at clamp(2.6rem, 6vw, 4.4rem), in carbon purple, with tabular numerals.",
+      "Do mark acceptance with the oxide stamp: 2px border, uppercase, 0.06em tracking, 0.78rem, weight 600, resting at -1.5 degrees.",
+      "Do fill a primary action with north navy and panel-white type, a 1px navy border, a 2px corner, and padding of 0.45rem 0.75rem.",
+      "Do keep an outline action transparent, with ink type and a 1px north navy border.",
+      "Do set the synthetic-demo line in the muted mix, directly under the bar."
+    ],
+    "donts": [
+      "Don't use carbon purple on draft amounts, buttons, links, or the bar.",
+      "Don't set headings, the stamp, or body copy in Source Serif 4.",
+      "Don't add a box-shadow, a hard offset shadow, or a picture.",
+      "Don't round the panels, the bar, the banners, or the stamp.",
+      "Don't use oxide red as a button fill or as the draft total."
+    ]
+  }
+}

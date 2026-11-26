@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.firm
+.testmuai
+test-results
+playwright-report
+blob-report
+*.log
+data/quote.json.tmp

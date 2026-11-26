@@ -1,0 +1,40 @@
+{
+  "id": "northline",
+  "freelancerName": "Mara Ellison",
+  "clientName": "Northline Studio",
+  "contactName": "Jonah Peck",
+  "synthetic": true,
+  "lines": [
+    {
+      "id": "identity",
+      "label": "Identity system",
+      "cents": 240000
+    },
+    {
+      "id": "launch",
+      "label": "Launch page",
+      "cents": 180000
+    },
+    {
+      "id": "rush",
+      "label": "Rush weekend",
+      "cents": 90000
+    }
+  ],
+  "accepted": {
+    "lines": [
+      {
+        "id": "identity",
+        "label": "Identity system",
+        "cents": 240000
+      },
+      {
+        "id": "launch",
+        "label": "Launch page",
+        "cents": 180000
+      }
+    ],
+    "totalCents": 420000,
+    "acceptedAt": "2026-11-12T18:00:00.000Z"
+  }
+}
